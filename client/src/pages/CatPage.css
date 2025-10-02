@@ -1,0 +1,7 @@
+.catpage-container {
+  padding: 20px;
+}
+
+.catpage-container h2 {
+  color: var(--primary);
+}

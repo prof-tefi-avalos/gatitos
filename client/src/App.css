@@ -1,0 +1,37 @@
+:root {
+  --bg: #ffffff;
+  --text: #333;
+  --primary: #4a90e2;
+}
+
+[data-theme="dark"] {
+  --bg: #121212;
+  --text: #f0f0f0;
+  --primary: #bb86fc;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  background: var(--primary);
+}
+
+nav button {
+  padding: 8px 14px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  background: white;
+}
+
+nav button:hover {
+  opacity: 0.8;
+}
